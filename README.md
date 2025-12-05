@@ -38,22 +38,24 @@ and can be toggled/closed with global hotkeys. And can be made to run automatica
 - pip install -r requirements.txt
 
 **To run manually:**
--python countdown_widget.py
+- python countdown_widget.py
 
 **Auto-start on Boot (Windows)**
 
 1. Build a standalone .exe using PyInstaller:
 2. Run `python -m PyInstaller --noconsole --onefile --name CountdownWidget countdown_widget.py`
 3. This will create:
-    |
-    |_.\build
-    |
-    |_.\dist
-    |
-    |_CountdownWidget.spec
+```bash
+  |
+  |__.\build
+  |
+  |__.\dist
+  |
+  |__CountdownWidget.spec
+```
 
-4. Press Win + R and type shell:startup (This will open a file explore window)
-5. Right click and select New->Shortcut and browse for the path where your executable was created(It will be in your project folder ex. ..\countdownwidget\dist\CountdownWidget.exe 
+5. Press Win + R and type shell:startup (This will open a file explore window)
+6. Right click and select New->Shortcut and browse for the path where your executable was created(It will be in your project folder ex. ..\countdownwidget\dist\CountdownWidget.exe 
 
 
 
