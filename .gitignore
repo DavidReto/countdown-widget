@@ -1,0 +1,63 @@
+# -------------------------
+# Python Bytecode / Cache
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+env/
+.venv/
+ENV/
+.ENV/
+
+# -------------------------
+# PyInstaller Build Artifacts
+# -------------------------
+build/
+dist/
+*.spec
+
+# -------------------------
+# PyInstaller temp files
+# -------------------------
+*.log
+
+# -------------------------
+# OS Generated Files
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# IDE / Editor Files
+# -------------------------
+
+# VSCode
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# -------------------------
+# Executables / Binaries
+# (Do NOT commit your .exe)
+# -------------------------
+*.exe
+*.dll
+
+# -------------------------
+# Misc
+# -------------------------
+*.cache
