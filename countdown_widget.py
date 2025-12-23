@@ -6,8 +6,8 @@ from PyQt5.QtWidgets import QApplication, QLabel, QWidget
 
 
 # ==== CONFIGURE YOUR MILESTONE HERE ====
-# Example: 16 May 2027
-TARGET_DATE = date(2027, 5, 16)
+# Example: 15 May 2027
+TARGET_DATE = date(2027, 5, 15)
 TITLE_TEXT = "Days until Forever Home"
 # =======================================
 
